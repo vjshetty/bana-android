@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">BANA</string>
+    <string name="app_description">Bunts Association of North America</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_spotlight">Spotlight</string>
+    <string name="menu_resources">Resources</string>
+    <string name="menu_about">About BANA</string>
+    <string name="menu_settings">Settings</string>
+    <string name="loading">Loading...</string>
+    <string name="error_connection">Connection Error</string>
+    <string name="try_again">Try Again</string>
+    <string name="share">Share</string>
+    <string name="menu">Menu</string>
+</resources>
